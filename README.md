@@ -1,42 +1,43 @@
-<h1 align="center">Hi 👋, I'm Anish Ranjan</h1>
-<h3 align="center">Building dynamic apps with React & intelligent systems with Python.</h3>
+# Hi, I'm Anish Ranjan 👋
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=ardev04&label=Profile%20views&color=0e75b6&style=flat" alt="Profile Views" />
-</p>
+**Full-stack engineer building web apps and AI agents that keep working when things break.**
 
----
+I work with TypeScript, Python, React and Node.js, from the interface down to the queue. I'm looking for full-stack and software engineering roles.
 
-### 🧑‍💻 About Me
+[![Email](https://img.shields.io/badge/Email-anish.ranjan004%40gmail.com-D14836?logo=gmail&logoColor=white)](mailto:anish.ranjan004@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Anish%20Ranjan-0A66C2)](https://www.linkedin.com/in/anish-ranjan-04bb7324b)
 
-- 🔭 Currently working on **web applications and AI-based systems**
-- 🌱 Exploring **React 19**, **Next.js**, and **robust image watermarking techniques**
-- 💬 Ask me about **frontend development, deep learning, and computer vision**
-- 🚀 Participated in **SIH 2024 (NLP project)** and built multiple ML and full-stack projects
-- 📫 How to reach me: [LinkedIn](https://www.linkedin.com/in/anishranjan04/) | 📧 anish.ranjan004@gmail.com
+## Featured projects
 
----
+| Project | What it does | Built with |
+|---|---|---|
+| [**SupportDesk**](https://github.com/ARDEV04/Support_Desk) · [live demo](https://supportdesk-hsu4.onrender.com) | Multi-tenant ticket and issue tracker with roles, SLA timers and a customer portal | FastAPI, PostgreSQL, React, TypeScript |
+| [**EventRelay**](https://github.com/ARDEV04/eventrelay) | Webhook delivery with retries and a dead-letter queue. All 6,000 deliveries arrived in a load test with 20% injected errors | TypeScript, Fastify, SQLite |
+| [**Ticket Resolution Agent**](https://github.com/ARDEV04/ticket-resolution-agent) | Support agent that needs human approval for every refund, with budgets, traces and a red-team suite | Python, LangGraph, Qdrant, MCP |
+| [**Support Agent Evals**](https://github.com/ARDEV04/support-agent-evals) | Scores support agents on 100 labelled cases. The held-out split exposed overfitting (92% dev, 65% held-out) | Python |
+| [**Olist Satisfaction**](https://github.com/ARDEV04/olist-satisfaction) | Why customers leave bad reviews: late orders are 8% of orders but 34% of 1–2★ reviews | SQL, Python, Streamlit |
+| [**ShopHub**](https://github.com/ARDEV04/E-Commerce-FullStack) | Multi-vendor marketplace with customer, seller and admin areas and PayPal sandbox checkout | Next.js, Prisma, PostgreSQL |
 
-### 🛠️ Languages & Tools
+## Experience
 
-<p align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="MySQL" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="40" height="40"/>
-  <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="PyTorch" width="40" height="40"/>
-  <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="TensorFlow" width="40" height="40"/>
-  <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit-learn" width="40" height="40"/>
-  <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="Seaborn" width="40" height="40"/>
-  <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="OpenCV" width="40" height="40"/>
-</p>
+**Applied AI Engineering Intern, DevRev** · Jan 2026 – Nov 2026
+- Shipped an event-driven CSAT survey snap-in to the DevRev marketplace
+- Raised an AI customer agent's accuracy from 74% to 93%
+- Led 15+ enterprise implementations, from discovery to go-live
 
----
+**Front-End Developer Intern, Glocybs** · Mar 2024 – May 2024
+- Built 5 React modules for an HR portal, secured with JWT authentication
 
-### 📊 GitHub Stats
+## Tech stack
 
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=ardev04&show_icons=true&locale=en&layout=compact" alt="Top Languages" />
-</p>
+**Languages:** TypeScript, JavaScript, Python, SQL  
+**Frontend:** React, Next.js, Tailwind CSS  
+**Backend:** Node.js, Express, Fastify, FastAPI  
+**Data:** PostgreSQL, MongoDB, SQLite, Prisma  
+**AI / ML:** LangGraph, Qdrant, MCP, PyTorch  
+**Tooling:** Docker, GitHub Actions
+
+## Education and achievements
+
+- B.Tech in Electronics and Communication Engineering, IIIT Bhagalpur (2026), CGPA 8.18
+- LeetCode Knight, 400+ problems solved, global rank 4 in Biweekly Contest 163
